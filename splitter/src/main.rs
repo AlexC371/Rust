@@ -1,7 +1,6 @@
 use std::env;
 use std::fs;
 use std::path::Path;
-#[derive(PartialEq, Debug)]
 enum Comm {
     Split { file: String, size: u64 },
     Unsplit { file: String },
